@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exclusive Customer Offer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: #f6f6f6;
+      color: #222;
+    }
+
+    header {
+      background: #fff;
+      padding: 14px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* HEADER LOGO */
+    .logo img {
+      height: 38px;
+      width: auto;
+      display: block;
+    }
+
+    .live {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      background: #2ecc71;
+      border-radius: 50%;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 80px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .offer-badge {
+      display: inline-block;
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 30px;
+      padding: 10px 18px;
+      font-size: 14px;
+    }
+
+    /* BRAND IMAGE BELOW OFFER */
+    .brand-below {
+      margin: 18px 0 12px;
+    }
+
+    .brand-below img {
+      height: 160px;
+      width: auto;
+      border-radius: 25px;
+      display: block;
+    }
+
+    h1 {
+      font-size: 44px;
+      color: #ff6a00;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      max-width: 500px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #111;
+      color: #fff;
+      padding: 14px 26px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .trust {
+      margin-top: 25px;
+      display: flex;
+      gap: 25px;
+      font-size: 13px;
+      color: #666;
+    }
+
+    /* GIFT CARD IMAGE */
+    .card {
+      width: 320px;
+      max-width: 100%;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      font-size: 12px;
+      color: #888;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .brand-below img {
+        margin: 0 auto;
+      }
+
+      .trust {
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .card {
+        margin: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <img src="ulta-logo-CYCBKqkM.png" alt="Ulta Beauty Logo">
+  </div>
+
+  <div class="live">
+    <div class="dot"></div>
+    1,842 people viewing now
+  </div>
+</header>
+
+<main class="container">
+  <div>
+    <div class="offer-badge">🎁 Exclusive Customer Offer</div>
+
+    <!-- BRAND IMAGE BELOW OFFER -->
+    <div class="brand-below">
+      <img src="ulta-giftcard-Bd9s9XwF.png" alt="Ulta Beauty">
+    </div>
+
+    <h1>Get $750*</h1>
+    <h2>Towards shopping at Ulta Beauty</h2>
+    
+
+    <p>
+      So good to see you here! Take a short survey about beauty,
+      products, and the world of women. As a thank you,
+      you'll receive a $750 gift card usable in-store and online.
+    </p>
+
+   <a href="https://gloffers.org/aff_c?offer_id=1181&aff_id=23608"
+   class="btn"
+   target="_blank"
+   rel="noopener noreferrer">
+   🎁 Get Started
+</a>
+
+    <div class="trust">
+      <span>🛍️ The Beauty Authority</span>
+      <span>✅ Verified Offer</span>
+    </div>
+  </div>
+
+  
+</main>
+
+<footer>
+  © Rewards Ulta, Inc. 2025
+</footer>
+
+</body>
+</html>
